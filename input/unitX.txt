@@ -1,0 +1,20 @@
+feelings
+sad
+tired
+angry
+scared
+happy
+bored
+nervous
+I think
+I believe
+I would say
+Are you happy?
+Yes, I am.
+No, I am not.
+Is she sad?
+Yes, she is.
+No, she is not.
+Are they tired?
+Yes, they are.
+No, they are not.
